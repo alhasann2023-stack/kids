@@ -1,0 +1,6 @@
+{
+  "name": "تطبيق حسون التعليمي",
+  "description": "An interactive, offline-first educational and entertainment application for preschoolers and kindergarten kids (3-6 years) in Arabic.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
