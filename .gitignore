@@ -16,3 +16,43 @@
 local.properties
 .env
 debug.keystore
+# Gradle
+.gradle/
+build/
+**/build/
+
+# Local configuration
+local.properties
+
+# Android Studio
+.idea/
+*.iml
+
+# Logs
+*.log
+
+# APK / AAB
+*.apk
+*.aab
+
+# Keystore (مهم جداً)
+*.jks
+*.keystore
+*.p12
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Captures
+captures/
+
+# Native
+.externalNativeBuild/
+.cxx/
+
+# Generated
+generated/
+
+# Firebase / Secrets (إذا كانت تحتوي أسرار)
+secrets.properties
